@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Login</title>
+</head>
+<body>
+
+<h2>Login Page</h2>
+
+<form onsubmit="return login()">
+    <label>Username:</label>
+    <input type="text" id="username" required>
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password" required>
+    <br><br>
+
+    <input type="submit" value="Login">
+</form>
+
+<p id="message"></p>
+
+<script>
+function login() {
+    var username = document.getElementById("username").value;
+    var password = document.getElementById("password").value;
+
+    if (username !== "" && password !== "") {
+        document.getElementById("message").innerHTML = "Logged in successfully!";
+    } else {
+        document.getElementById("message").innerHTML = "Please enter username and password!";
+    }
+
+    return false; 
+}
+</script>
+
+</body>
+</html>
